@@ -3,7 +3,7 @@
  * Plugin Name: Simple Slider by KWWD
  * Plugin URI:  https://kwwdcoding.github.io/kwwd-simple-slider/index.html
  * Description: Custom image carousel slider with URL Shortify integration.
- * Version:     1.2.8
+ * Version:     1.2.9
  * Author:      KWWD
  * Author URI:  https://www.kwwdcoding.com/
  * License:     GPL3
@@ -14,7 +14,7 @@
  */
 
 defined('ABSPATH') || exit;
-define('KWWD_Slider_VERSION', '1.2.8');
+define('KWWD_Slider_VERSION', '1.2.9');
 /**************************************************************
  * UPDATE CHECKER (GITHUB Method)
  *************************************************************/

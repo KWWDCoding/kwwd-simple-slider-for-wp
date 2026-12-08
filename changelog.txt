@@ -1,17 +1,19 @@
 CHANGELOG
 ===============================================================================================================
-2026-12-08 - v1.2.8 (Latest)
+2026-12-08 
+v1.2.9 (Latest)
+- Added Plugin Icons
+
+v1.2.8
 - Updated to latest version of Plugin Update Checker
 - Changed Plugin Author URL
 
 2026-04-30
-
 v.1.2.7 - Minor text fixes
 - Added in Plugin Author URL
 - Fixed broken plugin link
 
 2026-04-17
-
 v.1.2.6 - Shortlinks per slider
 - Added in per-slider shortlink prefix admin settings
 - Normalised settings variable names
