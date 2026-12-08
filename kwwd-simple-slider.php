@@ -3,7 +3,7 @@
  * Plugin Name: Simple Slider by KWWD
  * Plugin URI:  https://kwwdcoding.github.io/kwwd-simple-slider/index.html
  * Description: Custom image carousel slider with URL Shortify integration.
- * Version:     1.2.9
+ * Version:     1.3.0
  * Author:      KWWD
  * Author URI:  https://www.kwwdcoding.com/
  * License:     GPL3
@@ -14,7 +14,7 @@
  */
 
 defined('ABSPATH') || exit;
-define('KWWD_Slider_VERSION', '1.2.9');
+define('KWWD_Slider_VERSION', '1.3.0');
 /**************************************************************
  * UPDATE CHECKER (GITHUB Method)
  *************************************************************/
@@ -35,12 +35,10 @@ $myUpdateChecker->getVcsApi()->enableReleaseAssets();
 /** PLUGIN ICONS ***/
 $myUpdateChecker->addResultFilter(function($info) {
     if ($info) {
-        $githubAssets = 'https://raw.githubusercontent.com/KWWDCoding/kwwd-simple-slider-for-wp/main/assets/img/';
-
         $info->icons = array(
-            '1x'      => $githubAssets . 'icon-128x128.png',
-            '2x'      => $githubAssets . 'icon-256x256.png',
-            'default' => $githubAssets . 'icon-128x128.png',
+            '1x'      => 'https://raw.githubusercontent.com/KWWDCoding/kwwd-simple-slider-for-wp/main/assets/img/icon-128x128.png',
+            '2x'      => 'https://raw.githubusercontent.com/KWWDCoding/kwwd-simple-slider-for-wp/main/assets/img/icon-256x256.png',
+            'default' => 'https://raw.githubusercontent.com/KWWDCoding/kwwd-simple-slider-for-wp/main/assets/img/icon-128x128.png',
         );
     }
     return $info;
